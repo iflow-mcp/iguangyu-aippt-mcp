@@ -1,5 +1,5 @@
 [project]
-name = "aippt-mcp"
+name = "iflow-mcp_iguangyu-aippt-mcp"
 version = "0.0.3"
 description = "AIPPT-MCP: 讯飞智能PPT生成服务MCPServer，支持MCP协议和uvx一键启动。"
 readme = "README.md"
@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [project.scripts]
-aippt-mcp = "aippt_mcp.server:main"
+iflow-mcp_iguangyu-aippt-mcp = "aippt_mcp.server:main"
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]

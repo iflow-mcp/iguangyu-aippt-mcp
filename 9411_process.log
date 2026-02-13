@@ -1,0 +1,14 @@
+[2026-02-13] [success] 步骤1-获取项目: 成功fork并克隆项目iguangyu-aippt-mcp
+[2026-02-13] [success] 步骤2-阅读代码: 
+  - 项目类型: MCP服务端项目（使用FastMCP）
+  - 编程语言: Python
+  - 支持协议: stdio
+  - 入口点: aippt-mcp -> aippt_mcp.server:main
+  - 包含6个工具: get_theme_list, create_ppt_task, get_task_progress, create_outline, create_outline_by_doc, create_ppt_by_outline
+[2026-02-13] [success] 步骤3-本地测试: 
+  - 修改配置: 将包名改为 iflow-mcp_iguangyu-aippt-mcp
+  - 修复问题: FastMCP API变更，将description参数改为instructions
+  - 构建成功: uv build 生成 wheel 包
+  - 本地测试成功: 获取到6个工具 (get_theme_list, create_ppt_task, get_task_progress, create_outline, create_outline_by_doc, create_ppt_by_outline)
+  - 启动命令: python3 -m aippt_mcp.server
+  - 环境变量: AIPPT_APP_ID, AIPPT_API_SECRET (需要用户配置)
